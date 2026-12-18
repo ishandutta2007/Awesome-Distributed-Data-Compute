@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Compute Infrastructure](https://palantir.com)**  
-
-  Enterprise data operating system orchestrating multi-engine distributed compute (Spark, Flink, containerized Python/SQL transforms) with automatic data lineage, branch-aware builds, and granular resource governance.
-
-
-
-- **[Databricks Compute (Photon & Serverless)](https://databricks.com)**  
-
-  Cloud-native unified data and AI compute platform featuring auto-scaling clusters, the C++ vectorized Photon query engine, GPU pools, and instant serverless SQL and notebook compute.
-
-
-
-- **[Snowflake Virtual Warehouses](https://snowflake.com)**  
-
-  Independent, auto-scaling MPP (Massively Parallel Processing) compute clusters that query shared cloud storage concurrently without resource contention across BI, ETL, and Snowpark workloads.
-
-
-
-- **[AWS EC2 & Amazon EMR](https://amazon.com)**  
-
-  Elastic cloud compute and managed big-data framework for running distributed Apache Spark, Hive, Presto, Trino, and Flink clusters across EC2 Spot/On-Demand instances, EKS, and EMR Serverless.
-
-
-
-- **[Google Cloud Compute Engine & Dataproc](https://google.com)**  
-
-  High-performance cloud virtual machines and managed Apache Spark/Hadoop/Flink service featuring sub-90-second cluster spin-up, autoscaling policies, and preemptible VM support.
-
-
-
-- **[Microsoft Azure Synapse Analytics](https://microsoft.com)**  
-
-  Unified cloud analytics service combining dedicated and serverless SQL pools, managed Apache Spark compute, and data integration pipelines.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless cloud compute platform allowing Python engineers to fan out thousands of parallel CPU/GPU containers in milliseconds for distributed data pipelines, embeddings, and batch inference.
-
-
-
-- **[Anyscale](https://anyscale.com)**  
-
-  Managed cloud platform created by the authors of Ray for running distributed data ingestion (Ray Data), AI training, and scalable Python compute clusters without infrastructure management.
-
-
-
-- **[Coiled](https://coiled.io)**  
-
-  Cloud-hosted compute platform that provisions ephemeral, auto-scaling Dask and Python clusters in your own AWS, GCP, or Azure account in seconds for large-scale data processing.
-
-
-
-- **[RunPod](https://runpod.io)**  
-
-  Distributed GPU and CPU cloud compute platform offering serverless autoscaling workers and dedicated multi-node pods for high-throughput AI data processing and inference.
-
-
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Google Cloud Compute Engine & Dataproc](https://google.com)** | High-performance cloud VMs and managed Apache Spark/Hadoop/Flink service featuring sub-90-second cluster spin-up, autoscaling, and preemptible VM support. | Compute Engine from ~\.0076/hr (\e2-micro\); Dataproc management fee \.01/vCPU/hr + VM costs. | **Always-Free:** 1 \e2-micro\ VM/mo (US regions), 30 GB disk. **Trial:** \ credits for 90 days (Dataproc has no always-free tier). | **~\.5T** Market Cap (~\ TTM revenue, Alphabet) |
+| **[Microsoft Azure Synapse Analytics](https://microsoft.com)** | Unified cloud analytics service combining dedicated and serverless SQL pools, managed Apache Spark compute, and data integration pipelines. | Serverless SQL from **\.00/TB** processed; Dedicated SQL (\DW100c\) from **~\.20/hr**. | **Trial:** \ Azure credit for 30 days + 12 months of select free Azure services (no perpetual Synapse free tier). | **~\.0T+** Market Cap (\.8B FY26 revenue, Microsoft) |
+| **[AWS EC2 & Amazon EMR](https://amazon.com)** | Elastic cloud compute and managed big-data framework for running distributed Apache Spark, Hive, Presto, Trino, and Flink clusters across EC2, EKS, and EMR Serverless. | EC2 from ~\.0104/hr (\	3.micro\); EMR service fee from ~\.011/hr + EC2 instance costs. | **12-Month Free Tier:** 750 hrs/mo of \	2.micro\/\	3.micro\ EC2 + 30 GB EBS (EMR has no dedicated free tier). | **~\.81T** Market Cap (~\.4B TTM revenue, Amazon) |
+| **[Palantir Foundry Compute Infrastructure](https://palantir.com)** | Enterprise data operating system orchestrating multi-engine distributed compute (Spark, Flink, containerized Python/SQL transforms) with data lineage and governance. | Pilot/discovery entry from £1 (UK G-Cloud framework); cloud compute billed per vCPU/GPU; enterprise contracts start at \+/yr. | **Developer Sandbox (\uild.palantir.com\):** Persistent free tier capped at ~5 users, ~50 ontology object types, and governed LLM API rate limits. | **~\–\** Market Cap (\.48B FY25 / ~\.15B FY26E revenue) |
+| **[Databricks Compute (Photon & Serverless)](https://databricks.com)** | Cloud-native unified data and AI compute platform featuring auto-scaling clusters, the C++ vectorized Photon query engine, GPU pools, and serverless SQL. | Jobs Compute from **\.15/DBU** (Classic) or **\.35/DBU** (Serverless); SQL from **\.22/DBU** + cloud VM costs. | **Trial:** 14-day free trial with **\** in platform credits (cloud VM costs still apply). **Free Edition:** Serverless-only learning tier with strict quotas. | **\** Valuation (\+ ARR) |
+| **[Snowflake Virtual Warehouses](https://snowflake.com)** | Independent, auto-scaling MPP compute clusters that query shared cloud storage concurrently without resource contention across BI, ETL, and Snowpark workloads. | Standard Edition from **\.00/credit**; Enterprise from **\.00/credit**; Business Critical from **\.00/credit**. | **Trial:** 30-day free trial with **\** in free usage credits. | **~\** Enterprise Value (\.68B FY26 revenue) |
+| **[Modal](https://modal.com)** | Serverless cloud compute platform allowing Python engineers to fan out thousands of parallel CPU/GPU containers in milliseconds for data pipelines and batch inference. | Starter at **\/mo** + per-second compute; Team plan from **\/mo** (includes \/mo credits). | **Always-Free Starter:** **\/mo** in compute credits, 3 seats, 100–250 container concurrency, 1 TiB/mo egress. | **\.8B** Valuation (\ ARR) |
+| **[Anyscale](https://anyscale.com)** | Managed cloud platform created by the authors of Ray for running distributed data ingestion (Ray Data), AI training, and scalable Python compute clusters. | Pay-as-you-go per-second compute starting at **\/mo** base fee, scaled by CPU/GPU instance type. | **Trial:** **\** in free Anyscale signup credits to test clusters and AI workloads. | **~\.65B** Valuation (\+ ARR) |
+| **[RunPod](https://runpod.io)** | Distributed GPU and CPU cloud compute platform offering serverless autoscaling workers and dedicated multi-node pods for high-throughput AI data processing. | Community Cloud GPUs from **\.16/hr** (RTX A5000) or **\.34/hr** (RTX 4090); Secure Cloud from **\.27/hr**. | **Prepaid Only:** No permanent free tier or blanket free trial credits; requires loading minimum prepaid credit (at least 1 hr of chosen GPU). | **\** Valuation (\+ ARR) |
+| **[Coiled](https://coiled.io)** | Cloud-hosted compute platform that provisions ephemeral, auto-scaling Dask and Python clusters in your own AWS, GCP, or Azure account in seconds. | Free tier at **\/mo**; Basic from **\/mo** (2 seats); Professional from **\/mo** (6 seats) + \.05/CPU-hr overages. | **Always-Free Tier:** **500 CPU-hours/mo** (\/mo platform value), 1 seat, 1 workspace, hard cap with no overages. | **~\** Raised (~\–\ est. ARR, Private) |
 
 ## Open-Source GitHub Projects
 
